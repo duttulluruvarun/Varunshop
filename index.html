@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Assignment 3: E-Commerce Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">Varun's Shop</div>
+    <nav id="mainNav">
+      <a href="#home" data-nav>Home</a>
+      <a href="#products" data-nav>Product items</a>
+      <a href="#orders" data-nav>Orders</a>
+      <a href="#wishlist" data-nav>Wishlist</a>
+      <a href="#reviews" data-nav>Comments & Reviews</a>
+      <a href="#customer-care" data-nav>Customer Care</a>
+      <a href="#about" data-nav>About Us</a>
+      <a href="#contact" data-nav>Contact Us</a>
+    </nav>
+    <div class="auth">
+      <span id="welcomeText" class="small"></span>
+      <button id="btnLogin">Login</button>
+      <button id="btnRegister">Register</button>
+      <button id="btnLogout" class="hidden">Logout</button>
+    </div>
+    <button id="menuToggle" class="mobile-only">☰</button>
+  </header>
+
+  <main id="app">
+    <!-- Content injected by app.js -->
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

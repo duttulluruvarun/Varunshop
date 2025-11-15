@@ -1,0 +1,98 @@
+:root{
+  --accent:#2b7a78;
+  --muted:#666;
+  --card:#fff;
+  --bg:#f5f7fb;
+  --danger:#c94a4a;
+  --success:#2e8b57;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#222;
+  line-height:1.4;
+  -webkit-font-smoothing:antialiased;
+}
+
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:12px 20px;
+  background:linear-gradient(90deg,#ffffffcc, #eef6f6);
+  border-bottom:1px solid #eee;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.brand{ font-weight:700; color:var(--accent); font-size:20px; }
+nav a{ margin-right:10px; color:#333; text-decoration:none; font-size:14px; }
+nav a:hover{ text-decoration:underline; color:var(--accent) }
+.auth{ display:flex; align-items:center; gap:8px; font-size:14px; }
+.auth button{ padding:6px 10px; border-radius:6px; border:1px solid #ddd; background:white; cursor:pointer; }
+.hidden{ display:none }
+.mobile-only{ display:none; background:transparent; border:none; font-size:20px; cursor:pointer; }
+
+main#app{ padding:20px; max-width:1100px; margin:18px auto; min-height:60vh; }
+
+.card{
+  background:var(--card);
+  padding:16px;
+  border-radius:10px;
+  box-shadow:0 6px 18px rgba(40,40,60,0.06);
+  margin-bottom:16px;
+}
+
+/* Products grid */
+.products-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+  gap:14px;
+}
+.product{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  border:1px solid #eee;
+  padding:10px;
+  border-radius:8px;
+  background:#fff;
+}
+.product .title{ font-weight:600 }
+.product .price{ color:var(--accent); font-weight:700 }
+.product button{ padding:8px; border-radius:8px; cursor:pointer; border:1px solid #ddd; background:#fafafa }
+
+/* Forms */
+form .row{ display:flex; gap:10px; margin-bottom:10px }
+label{ display:block; font-size:13px; margin-bottom:6px; color:var(--muted) }
+input[type=text], input[type=password], input[type=email], textarea, select {
+  padding:8px; border:1px solid #ddd; border-radius:6px; width:100%;
+}
+small.error{ color:var(--danger); display:block; margin-top:6px }
+small.success{ color:var(--success); display:block; margin-top:6px }
+
+/* Tables */
+table{ width:100%; border-collapse:collapse; font-size:14px }
+th, td{ padding:8px; border-bottom:1px solid #eee; text-align:left }
+th{ font-weight:600; color:var(--muted) }
+
+/* Utilities */
+.flex{ display:flex; gap:10px; align-items:center }
+.center{ text-align:center }
+.kv{ display:flex; gap:6px; align-items:center; color:var(--muted); font-size:13px }
+.actions{ display:flex; gap:6px }
+.btn-danger{ background:var(--danger); color:white; border:none; padding:6px 8px; border-radius:6px; cursor:pointer }
+.btn-primary{ background:var(--accent); color:white; border:none; padding:6px 8px; border-radius:6px; cursor:pointer }
+.small{ font-size:13px; color:var(--muted) }
+
+/* Responsive */
+@media (max-width:880px){
+  nav{ display:none }
+  .mobile-only{ display:block }
+  header{ align-items:center }
+  .products-grid{ grid-template-columns:repeat(auto-fill,minmax(160px,1fr)) }
+}
